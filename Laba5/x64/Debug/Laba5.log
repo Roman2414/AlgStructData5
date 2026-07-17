@@ -1,0 +1,7 @@
+﻿  Laba5.cpp
+C:\Users\Рамиль\Desktop\Алгоритмы и СД\Лабы\Laba5\Laba5\Laba5.cpp(385,49): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Рамиль\Desktop\Алгоритмы и СД\Лабы\Laba5\Laba5\Laba5.cpp(386,45): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Рамиль\Desktop\Алгоритмы и СД\Лабы\Laba5\Laba5\Laba5.cpp(485,19): warning C4101: 'parent': unreferenced local variable
+C:\Users\Рамиль\Desktop\Алгоритмы и СД\Лабы\Laba5\Laba5\Laba5.cpp(476): warning C4715: 'Runway::mainProcces': not all control paths return a value
+C:\Users\Рамиль\Desktop\Алгоритмы и СД\Лабы\Laba5\Laba5\Laba5.cpp(86): warning C4715: 'BinaryTree<Plane>::Min': not all control paths return a value
+  Laba5.vcxproj -> C:\Users\Рамиль\Desktop\Алгоритмы и СД\Лабы\Laba5\x64\Debug\Laba5.exe
